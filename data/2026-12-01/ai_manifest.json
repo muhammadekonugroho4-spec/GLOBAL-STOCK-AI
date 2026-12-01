@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-01",
+  "source_screener": "2026-12-01",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+    "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+    "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+    "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
+  ]
+}
