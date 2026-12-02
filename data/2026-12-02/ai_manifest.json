@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-02",
+  "source_screener": "2026-12-02",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+    "Comex Gold, Silver Settle Lower",
+    "DeepSeek Won't Sink U.S. AI Titans",
+    "Financial Services Roundup: Market Talk",
+    "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat"
+  ]
+}
