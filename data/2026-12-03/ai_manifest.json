@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-03",
+  "source_screener": "2026-12-03",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+    "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+    "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+    "How Warren Buffett’s stock-selection strategy can live forever",
+    "Should you worry about AI cracking the encryption on your bank account? Here’s what to know."
+  ]
+}
