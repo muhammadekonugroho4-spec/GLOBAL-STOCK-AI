@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-03",
+  "tickers_evaluated": 598,
+  "screen_passed": 34,
+  "detective_findings": 81,
+  "findings_by_signal": {
+    "consistent_up": 30,
+    "unusual_volume": 26,
+    "breakout_52w": 25
+  }
+}
