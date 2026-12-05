@@ -1,0 +1,51 @@
+ticker,signal,value,detail,close,date
+AVZO,breakout_52w,10.79,close menyentuh/melampaui high 52 minggu,6.9,2026-12-04
+AHR,breakout_52w,2.01,close menyentuh/melampaui high 52 minggu,61.99,2026-12-04
+ATEX,breakout_52w,1.47,close menyentuh/melampaui high 52 minggu,115.06,2026-12-04
+AWK,breakout_52w,1.06,close menyentuh/melampaui high 52 minggu,157.04,2026-12-04
+APUR,breakout_52w,0.2,close menyentuh/melampaui high 52 minggu,10.15,2026-12-04
+AACP,breakout_52w,0.1,close menyentuh/melampaui high 52 minggu,10.16,2026-12-04
+ALUB,breakout_52w,0.1,close menyentuh/melampaui high 52 minggu,10.21,2026-12-04
+ADP,breakout_52w,0.04,close menyentuh/melampaui high 52 minggu,320.06,2026-12-04
+AACI,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.15,2026-12-04
+AACO,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.07,2026-12-04
+ACVA,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.5,2026-10-15
+AEAQ,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.17,2026-12-04
+APAC,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.36,2026-12-04
+ARTC,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.07,2026-12-04
+ATLQU,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.2,2026-12-04
+ATRC,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,66.02,2026-12-04
+ATKR,breakout_52w,-0.01,close menyentuh/melampaui high 52 minggu,94.92,2026-10-15
+ACA,breakout_52w,-0.03,close menyentuh/melampaui high 52 minggu,149.15,2026-10-22
+APXT,breakout_52w,-0.09,close menyentuh/melampaui high 52 minggu,10.23,2026-12-04
+AESP,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.08,2026-12-04
+ALPX,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.04,2026-12-04
+APMC,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.04,2026-12-04
+ARX,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,20.01,2026-12-04
+ATLQ,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.07,2026-12-04
+AXIN,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.44,2026-12-04
+AAUC,consistent_up,5.0,naik 5 hari beruntun,22.37,2026-12-04
+AREC,consistent_up,5.0,naik 5 hari beruntun,1.7,2026-12-04
+ARLO,consistent_up,5.0,naik 5 hari beruntun,14.11,2026-12-04
+ATEN,consistent_up,5.0,naik 5 hari beruntun,35.21,2026-12-04
+ATI,consistent_up,5.0,naik 5 hari beruntun,202.29,2026-12-04
+ARKR,unusual_volume,78.91,volume 78.9x rata-rata 20 hari,4.6,2026-12-04
+ABTS,unusual_volume,44.59,volume 44.6x rata-rata 20 hari,0.083,2026-12-04
+ACAA,unusual_volume,32.77,volume 32.8x rata-rata 20 hari,10.16,2026-12-04
+ARCIU,unusual_volume,22.41,volume 22.4x rata-rata 20 hari,10.16,2026-12-04
+ALVO,unusual_volume,8.07,volume 8.1x rata-rata 20 hari,4.21,2026-12-04
+ALPS,unusual_volume,4.25,volume 4.3x rata-rata 20 hari,0.5,2026-12-04
+AIFU,unusual_volume,3.8,volume 3.8x rata-rata 20 hari,11.57,2026-12-04
+ARQQ,unusual_volume,3.67,volume 3.7x rata-rata 20 hari,23.92,2026-12-04
+AGXI,unusual_volume,3.49,volume 3.5x rata-rata 20 hari,21.2,2026-12-04
+ATRC,unusual_volume,3.39,volume 3.4x rata-rata 20 hari,66.02,2026-12-04
+ATTO,unusual_volume,3.24,volume 3.2x rata-rata 20 hari,17.48,2026-12-04
+AVBC,unusual_volume,3.21,volume 3.2x rata-rata 20 hari,21.22,2026-12-04
+AI,unusual_volume,3.06,volume 3.1x rata-rata 20 hari,6.73,2026-12-04
+AFGB,unusual_volume,3.0,volume 3.0x rata-rata 20 hari,19.21,2026-12-04
+ATCX,unusual_volume,2.94,volume 2.9x rata-rata 20 hari,1.62,2026-12-04
+AROW,unusual_volume,2.84,volume 2.8x rata-rata 20 hari,36.01,2026-12-04
+ATLCL,unusual_volume,2.73,volume 2.7x rata-rata 20 hari,24.985,2026-11-27
+ABR,unusual_volume,2.68,volume 2.7x rata-rata 20 hari,0.92,2026-12-04
+ASST,unusual_volume,2.6,volume 2.6x rata-rata 20 hari,10.345,2026-12-04
+ATEN,unusual_volume,2.58,volume 2.6x rata-rata 20 hari,35.21,2026-12-04
