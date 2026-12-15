@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-15",
+  "source_screener": "2026-12-15",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+    "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+    "Why Oracle’s earnings beat could bring good news for the AI trade",
+    "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+    "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’"
+  ]
+}
