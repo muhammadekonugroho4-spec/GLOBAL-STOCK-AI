@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-17",
+  "source_screener": "2026-12-17",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+    "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns"
+  ]
+}
