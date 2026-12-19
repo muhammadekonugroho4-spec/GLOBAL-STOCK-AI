@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-19",
+  "source_screener": "2026-12-19",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+    "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
+  ]
+}
