@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-24",
+  "source_screener": "2026-12-24",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+    "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+    "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+  ]
+}
