@@ -1,0 +1,48 @@
+ticker,signal,value,detail,close,date
+AMT,breakout_52w,0.41,close menyentuh/melampaui high 52 minggu,200.66,2026-12-22
+AHR,breakout_52w,0.26,close menyentuh/melampaui high 52 minggu,64.34,2026-12-22
+AACP,breakout_52w,0.1,close menyentuh/melampaui high 52 minggu,10.21,2026-12-22
+AACI,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.17,2026-12-22
+ACVA,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.5,2026-10-15
+AESP,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.12,2026-12-22
+ALUB,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.28,2026-12-22
+ATLQ,breakout_52w,0.0,close menyentuh/melampaui high 52 minggu,10.1,2026-12-22
+ATKR,breakout_52w,-0.01,close menyentuh/melampaui high 52 minggu,94.92,2026-10-15
+ACA,breakout_52w,-0.03,close menyentuh/melampaui high 52 minggu,149.15,2026-10-22
+ALPX,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.08,2026-12-22
+APMC,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.07,2026-12-22
+APXT,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.25,2026-12-22
+AXIN,breakout_52w,-0.1,close menyentuh/melampaui high 52 minggu,10.46,2026-12-22
+ABBV,consistent_up,5.0,naik 5 hari beruntun,288.17,2026-12-22
+ACGL,consistent_up,5.0,naik 5 hari beruntun,102.0,2026-12-22
+ADNT,consistent_up,5.0,naik 5 hari beruntun,14.62,2026-12-22
+AEG,consistent_up,5.0,naik 5 hari beruntun,8.44,2026-12-22
+AEP,consistent_up,5.0,naik 5 hari beruntun,124.81,2026-12-22
+AER,consistent_up,5.0,naik 5 hari beruntun,172.67,2026-12-22
+AFL,consistent_up,5.0,naik 5 hari beruntun,115.07,2026-12-22
+AIG,consistent_up,5.0,naik 5 hari beruntun,75.87,2026-12-22
+ALC,consistent_up,5.0,naik 5 hari beruntun,78.06,2026-12-22
+ALLY,consistent_up,5.0,naik 5 hari beruntun,37.22,2026-12-22
+AM,consistent_up,5.0,naik 5 hari beruntun,21.17,2026-12-22
+AMP,consistent_up,5.0,naik 5 hari beruntun,476.05,2026-12-22
+AMT,consistent_up,5.0,naik 5 hari beruntun,200.66,2026-12-22
+APP,consistent_up,5.0,naik 5 hari beruntun,497.6,2026-12-22
+AROC,consistent_up,5.0,naik 5 hari beruntun,28.26,2026-12-22
+ASC,consistent_up,5.0,naik 5 hari beruntun,19.9,2026-12-22
+ATER,consistent_up,5.0,naik 5 hari beruntun,3.45,2026-12-22
+AIMD,unusual_volume,256.76,volume 256.8x rata-rata 20 hari,0.794,2026-12-22
+AGMH,unusual_volume,7.38,volume 7.4x rata-rata 20 hari,0.56,2026-12-22
+AIOT,unusual_volume,6.47,volume 6.5x rata-rata 20 hari,1.58,2026-12-22
+ATCX,unusual_volume,6.42,volume 6.4x rata-rata 20 hari,1.41,2026-12-22
+ATXG,unusual_volume,5.41,volume 5.4x rata-rata 20 hari,1.55,2026-12-22
+ALOVU,unusual_volume,4.59,volume 4.6x rata-rata 20 hari,10.16,2026-12-22
+ALTI,unusual_volume,4.09,volume 4.1x rata-rata 20 hari,1.74,2026-12-22
+AFRI,unusual_volume,4.01,volume 4.0x rata-rata 20 hari,10.82,2026-12-22
+ARCLU,unusual_volume,3.67,volume 3.7x rata-rata 20 hari,10.21,2026-12-23
+ATGL,unusual_volume,3.5,volume 3.5x rata-rata 20 hari,7.5,2026-12-22
+AMUB,unusual_volume,3.48,volume 3.5x rata-rata 20 hari,21.226,2026-12-23
+API,unusual_volume,3.06,volume 3.1x rata-rata 20 hari,4.26,2026-12-22
+ACTU,unusual_volume,3.04,volume 3.0x rata-rata 20 hari,0.196,2026-12-22
+ARBE,unusual_volume,2.88,volume 2.9x rata-rata 20 hari,0.265,2026-12-22
+AVRX,unusual_volume,2.81,volume 2.8x rata-rata 20 hari,26.1,2026-12-23
+ATLCL,unusual_volume,2.73,volume 2.7x rata-rata 20 hari,24.985,2026-11-27
