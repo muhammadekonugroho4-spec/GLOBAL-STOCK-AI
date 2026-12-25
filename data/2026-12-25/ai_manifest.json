@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-25",
+  "source_screener": "2026-12-25",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+    "Is the stock market open on Christmas? Will the post office deliver mail?",
+    "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
+  ]
+}
