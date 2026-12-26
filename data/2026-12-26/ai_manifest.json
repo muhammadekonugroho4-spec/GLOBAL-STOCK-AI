@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-26",
+  "source_screener": "2026-12-26",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "Is it fair to ask a family member for a loan right before Christmas?",
+    "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+  ]
+}
