@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-31",
+  "source_screener": "2026-12-31",
+  "analyzed": 10,
+  "engines": {
+    "mock": 10
+  },
+  "market_headlines": [
+    "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+    "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+    "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’"
+  ]
+}
