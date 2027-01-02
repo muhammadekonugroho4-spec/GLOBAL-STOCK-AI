@@ -1,0 +1,15 @@
+{
+  "run_date": "2027-01-02",
+  "source_screener": "2027-01-02",
+  "analyzed": 5,
+  "engines": {
+    "mock": 5
+  },
+  "market_headlines": [
+    "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+  ]
+}
